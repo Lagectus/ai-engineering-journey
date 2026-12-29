@@ -1,21 +1,19 @@
-# ai-engineering-journey
-Documenting my journey from Full Stack Developer to AI Engineer through daily coding, hands-on projects, and practical learning in Python, Machine Learning, Generative AI, LLMs, RAG, AI Agents, MCP, and production-ready AI applications. 🚀
+# AI Engineering Journey
 
- AI Engineering Journey
+Documenting my journey from **Full-Stack Developer to AI Engineer** through consistent learning, hands-on projects, and practical experimentation.
 
-Documenting my journey from "Full Stack Developer to AI Engineer" through consistent coding, hands-on projects, and practical learning.
+## What I'm exploring
 
-Exploring and building real-world applications with:
-
-- Python
-- Machine Learning & Deep Learning
-- Generative AI
-- Large Language Models (LLMs)
+- Python for AI development
+- Machine Learning and Deep Learning
+- Generative AI and Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
-- AI Agents & Agentic AI
+- AI agents and agentic systems
 - Model Context Protocol (MCP)
-- AI API Integration
-- Production-Ready AI Applications
+- AI API integration and production-ready applications
 
-My goal is to move beyond theory, build practical AI solutions, and develop the skills required to become an AI Engineer.
-Learn. Build. Experiment. Improve. Repeat.
+## My approach
+
+I’m focused on turning theory into practice: learning the fundamentals, building real-world projects, and improving with every experiment.
+
+**Learn. Build. Experiment. Improve. Repeat.** 🚀
